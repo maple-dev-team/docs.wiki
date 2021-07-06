@@ -8,10 +8,10 @@ $purchase->details
 ```
 
 Do this:
-<syntaxhighlight>
+```
 $purchase = Purchase::where('id', $id)->first();
 $purchase->details
-</syntaxhighlight>
+```
 
 Laravel will query the details when/if you need to use the details
 
@@ -20,14 +20,14 @@ Laravel will query the details when/if you need to use the details
 Simplify with eloquent:
 
 before:
-<syntaxhighlight>
+```
 $result = Transfer::where('id', $id)->get();
 $result[0]
-</syntaxhighlight>
+```
 
 after:
-<syntaxhighlight>
+```
 $result = Transfer::find($id);
 $result
-</syntaxhighlight>
+```
 https://laravel.com/docs/8.x/eloquent-collections#method-find
