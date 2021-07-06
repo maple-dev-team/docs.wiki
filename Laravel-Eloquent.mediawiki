@@ -1,0 +1,3 @@
+```
+ProductInventory::select('product_inventories.*')->join('products', 'products.id', '=', 'product_inventories.product_id')->orderBy('products.name', 'ASC')->get();
+```
