@@ -4,7 +4,6 @@
 
 3 ) sudo nano (or vim) /etc/ssh/ssh_config
 
-4 ) 
 ```
     /*EXAMPLE*/
     Host nexterp
