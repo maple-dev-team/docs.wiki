@@ -29,20 +29,20 @@ You don't need to close PHP files with: '''?>'''
 === Storing passwords ===
 
 ==== One way hash ====
-<syntaxhighlight lang="php">
+```
 	use Illuminate\Support\Facades\Hash;
 
 	$hashedString = Hash::make($plainText);
 	//or
 	$hashedString = bcrypt($plainText);
-</syntaxhighlight>
+```
 
 ==== Hash check ====
-<syntaxhighlight lang="php">
+```
 	use Illuminate\Support\Facades\Hash;
 
 	$result = Hash::check($plainText, $stringHash); // returns true/false
-</syntaxhighlight>
+```
 
 references:<br>
 https://laravel.com/docs/8.x/hashing#introduction<br>
