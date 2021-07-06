@@ -46,7 +46,8 @@ You don't need to close PHP files with: '''?>'''
 
 references:<br>
 https://laravel.com/docs/8.x/hashing#introduction<br>
-https://laravel.com/docs/8.x/helpers#method-bcrypt
+https://laravel.com/docs/8.x/helpers#method-bcrypt<br>
+https://xqsit.github.io/laravel-coding-guidelines/docs/naming-conventions/
 
 
 === Laravel naming conventions ===
