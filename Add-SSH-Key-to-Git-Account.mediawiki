@@ -1,0 +1,14 @@
+1. <code>$ cd ~/.ssh</code><br>
+2. <code>$ ssh-keygen -t ed25519 -C "your_email@example.com"</code><br>
+=== Follow the prompts: ===
+    a. > Generating public/private ed25519 key pair.
+    b. Enter a file in which to save the key (/home/you/.ssh/id_ed25519): [Press enter]
+    c. Enter passphrase (empty for no passphrase): [Type a passphrase]
+    d. Enter same passphrase again: [Type passphrase again]
+3. <code>$ eval "$(ssh-agent -s)"</code><br>
+4. <code>$ ssh-add ~/.ssh/id_ed25519</code><br>
+5. <code>$ cat ~/.ssh/id_ed25519</code><br>
+6. Copy the key from the terminal and add it to your GitHub (Settings-> SSH and GPG keys-> New SSH Key)
+
+=== Extra Reference ===
+    https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/adding-a-new-ssh-key-to-your-github-account
