@@ -1,0 +1,19 @@
+1 ) copy yours .pem files to ~/.ssh
+
+2 ) sudo chmod 400 *.pem
+
+3 ) sudo nano (or vim) /etc/ssh/ssh_config
+
+4 ) 
+```
+    /*EXAMPLE*/
+    Host nexterp
+    User ubuntu
+    HostName ec2-3-96-145-203.ca-central-1.compute.amazonaws.com
+    IdentityFile ~/.ssh/nexterp.pem
+```
+
+Now you can connect to the server:
+```
+ssh nexterp
+```
