@@ -1,0 +1,17 @@
+<code>$ sudo apt-get update</code>
+
+<code>$ sudo apt -y install software-properties-common</code>
+
+<code>$ sudo add-apt-repository ppa:ondrej/php</code>
+
+<code>$ sudo apt-get update</code>
+
+<code>$ sudo apt -y install php7.4</code>
+
+<code>$ sudo apt install php7.4-{bcmath,xml,curl,bz2,intl,gd,mbstring,mysql,zip,pgsql}</code>
+
+<code>$ sudo a2dismod php7.2</code>
+
+<code>$ sudo a2enmod php7.4</code>
+
+<code>$ sudo service apache2 restart</code>
