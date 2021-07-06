@@ -1,0 +1,18 @@
+https://developer.android.com/studio/install
+
+```
+$ sudo apt-get install adb
+$ sudo apt-get install android-tools-adb
+```
+
+
+-- check connected devices
+
+```
+$ lsusb 
+$ adb devices
+```
+
+On the phone
+
+Settings > Developer Option > Enable USB Debugging Mode.
