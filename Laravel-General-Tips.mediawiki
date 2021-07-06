@@ -2,10 +2,10 @@
 
 * IF YOU ARE NOT INSIDE A RESOURCE, BECAUSE WILL A QUERY FOR EACH ROW
 Instead of doing this:
-<syntaxhighlight>
+```
 $purchase = Purchase::where('id', $id)->with('details')->first();
 $purchase->details
-</syntaxhighlight>
+```
 
 Do this:
 <syntaxhighlight>
