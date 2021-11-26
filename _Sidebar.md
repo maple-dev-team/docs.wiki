@@ -1,2 +1,3 @@
 # NextERP
 ## Modules
+* [Stock Count]
