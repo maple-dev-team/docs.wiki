@@ -1,4 +1,2 @@
-> *  Modules
-
-* Inventory
-* Stock Count
+# NextERP
+## Modules
