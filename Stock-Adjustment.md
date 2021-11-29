@@ -1,5 +1,5 @@
 ## Objective
-The main function is to make specific adjustments in the warehouse.
+Make specific adjustments in the warehouse.
 
 ## Notes
 * The main difference from the system perspective of stock counting is the ability to create availability
