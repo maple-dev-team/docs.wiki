@@ -1,4 +1,7 @@
-* Main function is to check the products in the warehouse.
+## Objective
+Check the products in the warehouse.
+
+## Notes
 * Full Count/Low Stock Count or Weekly Count Types
 * All product should have availabilities in the system already.
 * The **Variance** rule: Input Qty - On hand
