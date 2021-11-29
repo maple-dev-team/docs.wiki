@@ -2,3 +2,4 @@
 ## Modules
 ### Inventory
 * [Stock Count](https://github.com/maple-dev-team/docs/wiki/Stock-Count)
+* [Stock Adjustment](https://github.com/maple-dev-team/docs/wiki/Stock-Adjustment)
