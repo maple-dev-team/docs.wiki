@@ -12,12 +12,12 @@ Make orders from supplier
 
 ### Rules
 
-* Status:
+* All Possible Status:
   *  DRAFT - Only Local changes. 
-  *  AWAITING_PAYMENT  - Replace IN_PROGRESS.
-  *  AWAITING_SHIPMENT - 
-  *  AWAITING_DELIVERY
-  *  PARTIALLY_RECEIVED - 
+  *  AWAITING PAYMENT  - Replace IN_PROGRESS.
+  *  AWAITING SHIPMENT - 
+  *  AWAITING DELIVERY
+  *  PARTIALLY RECEIVED - 
   *  RECEIVED - 
   *  VOIDED - 
 
