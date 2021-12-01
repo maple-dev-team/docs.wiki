@@ -41,8 +41,8 @@ Make orders from supplier
 
 ### Rule
 
-On the Purchases detail:
-Qty Receiving (Label only)
-Receiving data (Label only)
+* On the Purchases detail:
+* Qty Receiving (Label only)
+* Receiving data (Label only)
 
 
