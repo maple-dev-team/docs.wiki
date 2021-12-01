@@ -29,6 +29,7 @@ Make orders from supplier
 
 * CONFIRM PAYMENT
   * Update Status to AWAITING_SHIPMENT
+  * Decrease ON_ORDER qty and increase IN_TRANSIT qty
   * (Perhaps in future add option for receipt?)
 
 * CONFIRM SHIPMENT
