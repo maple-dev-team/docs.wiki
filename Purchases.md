@@ -44,5 +44,9 @@ Make orders from supplier
 * On the Purchases detail:
 * Qty Receiving (Label only)
 * Receiving data (Label only)
+* Qty
+* Price
+* Discount
+* Total (Tax, Qty, Discount, Price)
 * Ref?
 
