@@ -41,6 +41,8 @@ Make orders from supplier
 
 ### Rule
 
+* It is only possible to edit the purchase when it is in draft
+
 * On the Purchases detail:
 * Qty Receiving (Label only)
 * Receiving data (Label only)
