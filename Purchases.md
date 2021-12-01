@@ -3,7 +3,11 @@
 Make orders from supplier
 
 
-### Notes
+### Required Field
+* PO Number
+* Location
+
+### Rules
 
 * Status:
   *  DRAFT - Only Local changes. 
