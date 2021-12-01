@@ -4,9 +4,10 @@ Make orders from supplier
 
 
 ### Inputs
-* PO Number*
-* Location*
+* PO Number**
+* Location**
 
+** Required field
 
 
 ### Rules
