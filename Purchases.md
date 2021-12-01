@@ -27,5 +27,15 @@ Make orders from supplier
   * Validate that all Product Qty should be greater then 0
   * Update Stock Movement ON_ORDER qty from Purchases qty
 
+* CONFIRM PAYMENT
+  * Update Status to AWAITING_SHIPMENT
+  * (Perhaps in future add option for receipt?)
+
+* CONFIRM SHIPMENT
+  * Update Status to AWAITING_DELIVERY
+  * (Send warning if no tracking number?)
+* RECEIVE
+  * Redirect and create new receiving (draft) form with this PO selected
+
 
 
