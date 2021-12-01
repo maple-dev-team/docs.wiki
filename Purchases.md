@@ -7,8 +7,9 @@ Make orders from supplier
 
 * Status:
   *  DRAFT - Only Local changes. 
-  *  AWAITING_PAYMENT (IN_PROGRESS) - 
+  *  AWAITING_PAYMENT  - Same as IN_PROGRESS
   *  AWAITING_SHIPMENT - 
+  *  AWAITING_DELIVERY
   *  PARTIALLY_RECEIVED - 
   *  RECEIVED - 
   *  VOIDED - 
