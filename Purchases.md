@@ -22,8 +22,9 @@ Make orders from supplier
   *  VOIDED - 
 
 
+As user:
 
-* ON START ACTION
+* START
   * Update Status to AWAITING_PAYMENT
   * Validate that all Product Qty should be greater then 0
   * Update Stock Movement ON_ORDER qty from Purchases qty
