@@ -3,9 +3,11 @@
 Make orders from supplier
 
 
-### Required Field
-* PO Number
-* Location
+### Inputs
+* PO Number*
+* Location*
+
+
 
 ### Rules
 
