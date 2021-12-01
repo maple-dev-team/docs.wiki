@@ -7,4 +7,4 @@
 * [HPLC](https://github.com/maple-dev-team/docs/wiki/HPLC)
 
 ### Purchases
-* [Purchases] https://github.com/maple-dev-team/docs/wiki/Purchases
+* [Purchases](https://github.com/maple-dev-team/docs/wiki/Purchases)
