@@ -39,4 +39,10 @@ Make orders from supplier
   * Redirect and create new receiving (draft) form with this PO selected
 
 
+### Rule
+
+On the Purchases detail:
+Qty Receiving (Label only)
+Receiving data (Label only)
+
 
