@@ -22,8 +22,6 @@ Make orders from supplier
   *  VOIDED - 
 
 
-As user:
-
 * START
   * Update Status to AWAITING_PAYMENT
   * Validate that all Product Qty should be greater then 0
