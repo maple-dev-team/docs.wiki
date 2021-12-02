@@ -17,8 +17,6 @@ Receive incoming stock
   *  DRAFT - Only Local changes. 
   *  IN PROGRESS
   *  RECEIVED
-  *  ALLOCATION DRAFT
-  *  ALLOCATED
 
 
 ### Actions
