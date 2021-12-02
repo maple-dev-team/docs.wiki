@@ -1,4 +1,5 @@
 
+### Through your bash console
 Step 1:
 ```sh
 aws ec2-instance-connect send-ssh-public-key \
@@ -12,3 +13,6 @@ Step 2:
 ```sh
 ssh -i your_key.pub ubuntu@ec2-15-222-109-19.ca-central-1.compute.amazonaws.com
 ```
+
+See more: 
+[Connect using EC2 Instance Connect](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-instance-connect-methods.html)
