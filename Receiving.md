@@ -1,6 +1,5 @@
 ### Objective
-
-Make orders from supplier
+Receive incoming stock
 
 
 ### Inputs
