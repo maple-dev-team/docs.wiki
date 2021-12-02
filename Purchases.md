@@ -29,11 +29,11 @@ Make orders from supplier
 
 * CONFIRM PAYMENT
   * Update Status to AWAITING_SHIPMENT
-  * Decrease ON_ORDER qty and increase IN_TRANSIT qty
   * (Perhaps in future add option for receipt?)
 
 * CONFIRM SHIPMENT
   * Update Status to AWAITING_DELIVERY
+  * Decrease ON_ORDER qty and increase IN_TRANSIT qty
   * (Send warning if no tracking number?)
 * RECEIVE
   * Redirect and create new receiving (draft) form with this PO selected
