@@ -4,7 +4,9 @@ Make orders from supplier
 
 
 ### Inputs
-* PO Number*
+* Receiving Type*
+* Receiving Date*
+* PO Number(s) / Transfer Number
 * Location*
 
 *Required field
@@ -14,40 +16,18 @@ Make orders from supplier
 
 * All Possible Status:
   *  DRAFT - Only Local changes. 
-  *  AWAITING PAYMENT  - Replace IN_PROGRESS.
-  *  AWAITING SHIPMENT - 
-  *  AWAITING DELIVERY
-  *  PARTIALLY RECEIVED - 
-  *  RECEIVED - 
-  *  VOIDED - 
+  *  IN PROGRESS
+  *  RECEIVED
+  *  ALLOCATION DRAFT
+  *  ALLOCATED
 
 
+### Actions
 * START
-  * Update Status to AWAITING_PAYMENT
-  * Validate that all Product Qty should be greater then 0
-  * Update Stock Movement ON_ORDER qty from Purchases qty
+  * Update Status to IN PROGRESS
+  * Lock in Location, PO(s)/Transfer, Expected Qty
 
-* CONFIRM PAYMENT
-  * Update Status to AWAITING_SHIPMENT
-  * (Perhaps in future add option for receipt?)
-
-* CONFIRM SHIPMENT
-  * Update Status to AWAITING_DELIVERY
-  * Decrease ON_ORDER qty and increase IN_TRANSIT qty
-  * (Send warning if no tracking number?)
-* RECEIVE
-  * Redirect and create new receiving (draft) form with this PO selected
-
-
-### Rule
-
-* It is only possible to edit the purchase when it is in draft
-
-* On the Purchases detail:
-* Qty Receiving (Label only)
-* Receiving data (Label only)
-* Qty
-* Price
-* Discount
-* Total (Tax, Qty, Discount, Price)
-* Ref?
+* CHECK & FINISH
+  * Check for variances, if variances give warning (show variances) and confirmation on finish
+  * if confirmed, Update Status to RECEIVED else reset scanned values for items with variance > 0
+  * if RECEIVED, set In Transit qty to On Hand
