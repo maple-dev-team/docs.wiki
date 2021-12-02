@@ -8,3 +8,8 @@
 
 ### Purchases
 * [Purchases](https://github.com/maple-dev-team/docs/wiki/Purchases)
+
+
+## Shared
+
+* [Product Adding Process](https://github.com/maple-dev-team/docs/wiki/Product-Adding-Process)
