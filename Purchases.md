@@ -57,3 +57,6 @@ Make orders from supplier
 ![Flow](https://github.com/maple-dev-team/docs/blob/4805b1108503f4b635543002010465814fe9615e/files/Purchase.png)
 
 
+### Status
+![Status](https://github.com/maple-dev-team/docs/blob/5c56ce29f2fca0d71579726e37c9245b66c57eb8/files/PurchaseStatus@2x%20(1).png)
+
