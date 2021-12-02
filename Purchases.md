@@ -53,6 +53,6 @@ Make orders from supplier
 * Ref?
 
 
-[Flow](https://github.com/maple-dev-team/docs/blob/f06147417e2e31de1db752fb9f90631661165d86/files/Purchase.png)
+### [Flow](https://raw.githubusercontent.com/maple-dev-team/docs/main/files/Purchase.png?token=ACDLJLQIZSLTGBLLMYHQA53BVYMW4)
 
 
