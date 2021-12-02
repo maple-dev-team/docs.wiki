@@ -53,7 +53,7 @@ Make orders from supplier
 * Ref?
 
 
-### [Flow](https://github.com/maple-dev-team/docs/blob/3237d4b87e0d96c587c8961934010cac6c44e466/files/Purchase.png)
+### [Flow](https://whimsical.com/purchase-QJPCqVCG1jrPKyKiFmW6Sx)
 ![Flow](https://github.com/maple-dev-team/docs/blob/4805b1108503f4b635543002010465814fe9615e/files/Purchase.png)
 
 
