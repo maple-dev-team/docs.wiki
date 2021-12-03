@@ -32,6 +32,11 @@ Make orders from supplier
   * Decrease ON_ORDER qty and increase IN_TRANSIT qty
   * (Send warning if no tracking number?)
 
+### Payment Info
+* CONFIRM PAYMENT
+  * Some sort of Xero accounting results?
+  * Show PO as payed
+  * alert if status not payed near invoice due date?
 ### Rule
 
 * It is only possible to edit the purchase when it is in draft
