@@ -14,9 +14,6 @@ Make orders from supplier
 
 * All Possible Status:
   *  DRAFT - Only Local changes. 
-  *  AWAITING PAYMENT  - Replace IN_PROGRESS.
-  *  AWAITING SHIPMENT - 
-  *  AWAITING DELIVERY
   *  PARTIALLY RECEIVED - 
   *  RECEIVED - 
   *  VOIDED - 
@@ -51,6 +48,8 @@ Make orders from supplier
 * Discount
 * Total (Tax, Qty, Discount, Price)
 * Ref?
+* PAYMENT INFO
+* SHIPMENT & DELIVERY INFO
 
 
 ### [Flow](https://raw.githubusercontent.com/maple-dev-team/docs/4805b1108503f4b635543002010465814fe9615e/files/Purchase.png?token=ACDLJLVLAGKMAXLPNHTM2YTBWJ24I)
