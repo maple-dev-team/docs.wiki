@@ -20,7 +20,7 @@ Receive incoming stock
 
 
 ### Actions
-* START
+* START (Only by warehouse admin)
   * Update Status to IN PROGRESS
   * Lock in Location, PO(s)/Transfer, Expected Qty
 
