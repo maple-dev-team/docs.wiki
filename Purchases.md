@@ -27,7 +27,7 @@ Make orders from supplier
 * RECEIVE
   * Redirect and create new receiving (draft) form with this PO selected
 
-### SHIPMENT INFO
+### Shipment Info
 * CONFIRM SHIPMENT
   * Decrease ON_ORDER qty and increase IN_TRANSIT qty
   * (Send warning if no tracking number?)
