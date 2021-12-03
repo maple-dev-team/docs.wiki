@@ -47,6 +47,9 @@ Make orders from supplier
 * PAYMENT INFO
 * SHIPMENT & DELIVERY INFO
 
+### Future Changes
+* Bin Removal
+
 
 ### [Flow](https://raw.githubusercontent.com/maple-dev-team/docs/4805b1108503f4b635543002010465814fe9615e/files/Purchase.png?token=ACDLJLVLAGKMAXLPNHTM2YTBWJ24I)
 ![Flow](https://github.com/maple-dev-team/docs/blob/4805b1108503f4b635543002010465814fe9615e/files/Purchase.png)
