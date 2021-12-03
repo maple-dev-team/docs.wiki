@@ -10,7 +10,7 @@ Make orders from supplier
 *Required field
 
 
-### Rules
+### Overview
 
 * All Possible Status:
   *  DRAFT - Only Local changes. 
@@ -37,7 +37,7 @@ Make orders from supplier
   * Some sort of Xero accounting results?
   * Show PO as payed
   * alert if status not payed near invoice due date?
-### Rule
+### Editing Rules/Fields
 
 * It is only possible to edit the purchase when it is in draft
 
