@@ -51,6 +51,7 @@ Make orders from supplier
 * Ref?
 * PAYMENT INFO
 * SHIPMENT & DELIVERY INFO
+* ETA Based on supplier lead time (or supplier product lead time if available)
 
 ### Future Changes
 * Bin Removal
