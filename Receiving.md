@@ -28,3 +28,5 @@ Receive incoming stock
   * Check for variances, if variances give warning (show variances) and confirmation on finish
   * if confirmed, Update Status to RECEIVED else reset scanned values for items with variance > 0
   * if RECEIVED, set In Transit qty to On Hand
+
+### Flow
