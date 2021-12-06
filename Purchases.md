@@ -62,6 +62,6 @@ Make orders from supplier
 ![Flow](https://github.com/maple-dev-team/docs/blob/4805b1108503f4b635543002010465814fe9615e/files/Purchase.png)
 
 
-### [Status](https://raw.githubusercontent.com/maple-dev-team/docs/8eeba85d709e4dc48e4ff7c6e56eb561e409f632/files/PurchaseStatus.png?token=ACDLJLWQ7JWWCQIP7CCWVVTBWJ462)
+### [Status](https://raw.githubusercontent.com/maple-dev-team/docs/c7db343110a1b1f42f8696a1d9b9f97aa002edcf/files/PurchaseStatus.png?token=ACDLJLSOUWIAEIH65H2UNTDBW6KVM)
 ![Status](https://github.com/maple-dev-team/docs/blob/c7db343110a1b1f42f8696a1d9b9f97aa002edcf/files/PurchaseStatus.png)
 
