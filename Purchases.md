@@ -13,11 +13,12 @@ Make orders from supplier
 ### Overview
 
 * All Possible Status:
-  *  DRAFT - Only Local changes.
-  *  IN PROGRESS -
-  *  PARTIALLY RECEIVED - 
-  *  RECEIVED - 
-  *  VOIDED - 
+  *  DRAFT (Local changes)
+  *  IN PROGRESS
+  *  IN TRANSIT
+  *  PARTIALLY RECEIVED 
+  *  RECEIVED
+  *  VOIDED
 
 
 * START
