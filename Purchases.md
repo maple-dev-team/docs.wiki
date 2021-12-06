@@ -58,7 +58,7 @@ Make orders from supplier
 * Bin Removal
 
 
-### [Flow](https://raw.githubusercontent.com/maple-dev-team/docs/4805b1108503f4b635543002010465814fe9615e/files/Purchase.png?token=ACDLJLVLAGKMAXLPNHTM2YTBWJ24I)
+### [Flow](https://raw.githubusercontent.com/maple-dev-team/docs/e043efce08ea503a1e76b650d03d0349e0e2c92f/files/Purchase.png?token=ACDLJLSGHU3IEPE2S2HVBFLBW6WWS)
 ![Flow](https://github.com/maple-dev-team/docs/blob/e043efce08ea503a1e76b650d03d0349e0e2c92f/files/Purchase.png)
 
 
