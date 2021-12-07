@@ -4,7 +4,7 @@ Make orders from supplier
 
 
 ### Inputs
-* PO Number*
+* PO Number* (auto increment number by default)
 * Location*
 
 *Required field
