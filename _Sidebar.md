@@ -11,7 +11,7 @@
 ### Receiving
 * [Receiving](https://github.com/maple-dev-team/docs/wiki/Receiving)
 ### Allocating
-* [Receiving](https://github.com/maple-dev-team/docs/wiki/Allocating)
+* [Allocating](https://github.com/maple-dev-team/docs/wiki/Allocating)
 ## Shared
 
 * [Product Adding Process](https://github.com/maple-dev-team/docs/wiki/Product-Adding-Process)
