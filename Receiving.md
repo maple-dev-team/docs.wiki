@@ -20,6 +20,9 @@ Receive incoming stock
 
 
 ### Actions
+* SYNC PO(s)/Transfer
+  * Remove all & Sync OR Add& ignore current
+  * Prefill Expected qtys with PO order qtys
 * START (Only by warehouse admin)
   * Update Status to IN PROGRESS
   * Lock in Location, PO(s)/Transfer, Expected Qty
