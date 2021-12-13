@@ -30,4 +30,4 @@ Receive incoming stock
   * if RECEIVED, set In Transit qty to On Hand
 
 ### [Flow](https://github.com/maple-dev-team/docs/blob/main/files/Receiving.png?raw=true)
-![Flow](https://github.com/maple-dev-team/docs/blob/135e7f7b41fced3b90a43b9a07a9adea44a9e850/files/Receiving.png)
+![Flow](https://github.com/maple-dev-team/docs/blob/f10a71915d35d204ad09c2048dff76e862127909/files/Receiving.png)
