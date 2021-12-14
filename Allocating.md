@@ -8,8 +8,8 @@ Link Received Stock to open PO(s)/Transfer
 
 ### Inputs
 * Allocation Date*
-* Receiving ID
-* PO Number(s) / Transfer Number
+* Receiving ID*
+* PO Number(s) / Transfer Number*
 * Location*
 
 *Required field
