@@ -32,5 +32,5 @@ Link Received Stock to open PO(s)/Transfer
   * Check for variances between received qty and PO qty, if variances give warning (show variances) and confirmation on finish
   * if confirmed, Update Status to FINISHED & set statuses for transfer or PO(s) to RECEIVED/PARTIALLY RECEIVED (check each specific PO) (does not affect inventory)
 //Flow not done
-### [Flow](//)
-![Flow](//)
+### [Flow](https://github.com/maple-dev-team/docs/blob/main/files/Allocation.png?raw=true)
+![Flow](https://github.com/maple-dev-team/docs/blob/dd4d9cbc253f941def9f33e879b6335cc0961df0/files/Allocation.png)
