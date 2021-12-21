@@ -5,7 +5,7 @@ Receive incoming stock
 ### Inputs
 * Receiving Type*
 * Receiving Date*
-* PO Number(s) / Transfer Number
+* PO Number(s) / Transfer Number (Filter by supplier/location/PO Status -In Transit)
 * Location*
 
 *Required field
