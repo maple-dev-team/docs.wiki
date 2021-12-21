@@ -7,6 +7,10 @@ Make orders from supplier
 * PO Number* (auto increment number by default)
 * Location*
 
+* Date Created (Current Date)
+
+* Tax Rule (Set the default tax rule for add products)
+
 *Required field
 
 
