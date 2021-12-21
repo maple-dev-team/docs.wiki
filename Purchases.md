@@ -24,6 +24,9 @@ Make orders from supplier
   *  RECEIVED
   *  VOIDED
 
+* VOID
+ * Should not exists inv_receiving_po.
+ * 
 
 * START
   * Update Status to IN PROGRESS
