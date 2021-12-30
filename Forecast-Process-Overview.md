@@ -1,1 +1,3 @@
-This page shows an overview of the Forecasting Process
+### Objective
+
+This is an overview of all the Forecasting Process.
