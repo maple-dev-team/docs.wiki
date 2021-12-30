@@ -73,4 +73,3 @@ Make orders from supplier
 ### [Status](https://raw.githubusercontent.com/maple-dev-team/docs/e043efce08ea503a1e76b650d03d0349e0e2c92f/files/Purchase.png?token=ACDLJLSPZ23BMUR2YKOJBM3BW6WUA)
 ![Status](https://github.com/maple-dev-team/docs/blob/c7db343110a1b1f42f8696a1d9b9f97aa002edcf/files/PurchaseStatus.png)
 
-![Status](https://github.com/maple-dev-team/docs/blob/dd4d9cbc253f941def9f33e879b6335cc0961df0/files/PurchaseStatus.png)
