@@ -66,6 +66,12 @@ Make orders from supplier
 
 Clone the PO with all details in DRAFT
 
+### Upload Details
+
+Purchase import from xlx. 
+
+
+
 ### Future Changes
 * Bin Removal
 
@@ -77,3 +83,5 @@ Clone the PO with all details in DRAFT
 ### [Status](https://raw.githubusercontent.com/maple-dev-team/docs/e043efce08ea503a1e76b650d03d0349e0e2c92f/files/Purchase.png?token=ACDLJLSPZ23BMUR2YKOJBM3BW6WUA)
 ![Status](https://github.com/maple-dev-team/docs/blob/c7db343110a1b1f42f8696a1d9b9f97aa002edcf/files/PurchaseStatus.png)
 
+
+***
