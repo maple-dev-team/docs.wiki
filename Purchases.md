@@ -62,6 +62,10 @@ Make orders from supplier
 * SHIPMENT & DELIVERY INFO
 * ETA Based on supplier lead time (or supplier product lead time if available)
 
+### Clone
+
+Clone the PO with all details in DRAFT
+
 ### Future Changes
 * Bin Removal
 
