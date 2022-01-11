@@ -6,7 +6,7 @@ Display list of Forecast Periods.
 
 #### Table Columns
 
-* Name: Name selected by the user that identifies the Forecasting Period.
+* Name: Name selected by the user to identify the Forecasting Period.
 * Author: Name of the user that created the Forecasting Period.
 * Start Date: Date when the Forecasting Period starts.
 * End Date: Date when the Forecasting Period ends.
