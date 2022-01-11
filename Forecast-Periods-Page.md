@@ -23,5 +23,5 @@ Both filters need to be filled to filter the table data. If one these two filter
 * Create: Redirects for the [Forecasting Period Form page](https://github.com/maple-dev-team/docs/wiki/Forecasting-Period-Form-Page) where the user can create a new Forecasting Period
 * Table Row - Edit: Redirects for the [Forecasting Period Form page](https://github.com/maple-dev-team/docs/wiki/Forecasting-Period-Form-Page) sending the id of the Forecasting Period of the table row selected.
 * Table Row - Delete: delete the Forecasting Period of the table row selected.
-> * Deletion Rules: 
+  *  Deletion Rules: 
 
