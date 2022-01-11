@@ -7,5 +7,5 @@ Approval Date
 Name
 Regulatory Status
 
-### [Flow](https://github.com/maple-dev-team/docs/blob/main/files/Receiving.png?raw=true)
-![Flow](https://github.com/maple-dev-team/docs/blob/f10a71915d35d204ad09c2048dff76e862127909/files/Receiving.png)
+### [Flow](https://github.com/maple-dev-team/docs/blob/3e449672af5423bf4cae6c06eb02adee7e2d50b1/files/recipes.png?raw=true)
+![Flow](https://github.com/maple-dev-team/docs/blob/3e449672af5423bf4cae6c06eb02adee7e2d50b1/files/recipes.png)
