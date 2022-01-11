@@ -4,3 +4,24 @@ Display list of Forecast Periods.
 
 ### Overview
 
+#### Table Columns
+
+* Name: Name selected by the user that identifies the Forecasting Period.
+* Author: Name of the user that created the Forecasting Period.
+* Start Date: Start Date of the Forecasting Period.
+* End Date: End Date of the Forecasting Period.
+
+#### Table Filters
+
+* Period Type: Select if you will filter the table by Start Date or End Date of the Forecasting Period.
+* Date Range (Start Date - End Date): Date range in which search the Period Type selected.
+
+Both filters need to be filled to filter the table data. If one these two filters is empty, the data will not be filtered.
+
+#### Page Actions
+
+* Create: Redirects for the [Forecasting Period Form page](https://github.com/maple-dev-team/docs/wiki/Forecasting-Period-Form-Page) where the user can create a new Forecasting Period
+* Table Row - Edit: Redirects for the [Forecasting Period Form page](https://github.com/maple-dev-team/docs/wiki/Forecasting-Period-Form-Page) sending the id of the Forecasting Period of the table row selected.
+* Table Row - Delete: delete the Forecasting Period of the table row selected.
+> * Deletion Rules: 
+
