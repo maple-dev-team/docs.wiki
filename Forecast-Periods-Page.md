@@ -8,8 +8,8 @@ Display list of Forecast Periods.
 
 * Name: Name selected by the user that identifies the Forecasting Period.
 * Author: Name of the user that created the Forecasting Period.
-* Start Date: Start Date of the Forecasting Period.
-* End Date: End Date of the Forecasting Period.
+* Start Date: Date when the Forecasting Period starts.
+* End Date: Date when the Forecasting Period ends.
 
 #### Table Filters
 
