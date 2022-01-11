@@ -19,6 +19,8 @@
 * [Production Plans Page](https://github.com/maple-dev-team/docs/wiki/Forecast-Production-Plans-Page)
 * [Production Plan Form Page](https://github.com/maple-dev-team/docs/wiki/Forecast-Production-Plan-Form-Page)
 * [Production Qty Ranges Page](https://github.com/maple-dev-team/docs/wiki/Production-Qty-Ranges-Page)
+### R&D
+* [Recipes](https://github.com/maple-dev-team/docs/wiki/Recipes)
 ## Shared
 
 * [Product Adding Process](https://github.com/maple-dev-team/docs/wiki/Product-Adding-Process)
