@@ -15,7 +15,7 @@ Display list of Forecast Production Plans.
 #### Page Actions
 
 * **Create**: Redirects for the [Forecast Production Plan Form Page](https://github.com/maple-dev-team/docs/wiki/Forecast-Production-Plan-Form-Page) where the user can create a new Forecasting Production Plan.
-  *  Rules: Show create button if the Forecasting Period has not ended (Current Date > Forecasting Period End Date).
+  *  **Rules**: Show create button if the Forecasting Period has not ended (Current Date > Forecasting Period End Date).
 * **Table Row - Edit**: Redirects for the [Forecast Production Plan Form Page](https://github.com/maple-dev-team/docs/wiki/Forecast-Production-Plan-Form-Page) sending the id of the Forecasting Production Plan selected to be loaded.
 * **Table Row - Delete**: delete the Forecasting Production Plan selected.
-  *  Rules: Show delete button if the Forecasting Production Plan wasn't submitted.
+  *  **Rules**: Show delete button if the Forecasting Production Plan wasn't submitted.
