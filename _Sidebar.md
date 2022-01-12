@@ -15,7 +15,7 @@
 ### Forecast
 * [Process Overview](https://github.com/maple-dev-team/docs/wiki/Forecast-Process-Overview)
 * [Periods Page](https://github.com/maple-dev-team/docs/wiki/Forecast-Periods-Page)
-* [Period Form Page](https://github.com/maple-dev-team/docs/wiki/Forecasting-Period-Form-Page)
+* [Period Form Page](https://github.com/maple-dev-team/docs/wiki/Forecast-Period-Form-Page)
 * [Production Plans Page](https://github.com/maple-dev-team/docs/wiki/Forecast-Production-Plans-Page)
 * [Production Plan Form Page](https://github.com/maple-dev-team/docs/wiki/Forecast-Production-Plan-Form-Page)
 * [Production Qty Ranges Page](https://github.com/maple-dev-team/docs/wiki/Production-Qty-Ranges-Page)
