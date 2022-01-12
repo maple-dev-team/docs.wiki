@@ -16,7 +16,7 @@ Display list of Forecast Periods.
 * **Period Type**: Select if you will filter the table by Start Date or End Date of the Forecasting Period.*
 * **Date Range** (Start Date - End Date): Date range in which search the Period Type selected.*
 
-*Both filters need to be filled to filter the table data. If one these two filters is empty, the data will not be filtered.
+*Both filters need to be filled to filter the table data by date. If one these two filters is empty, the data will not be filtered.
 
 #### Page Actions
 
