@@ -23,5 +23,5 @@ Display list of Forecast Periods.
 * Create: Redirects for the [Forecasting Period Form page](https://github.com/maple-dev-team/docs/wiki/Forecasting-Period-Form-Page) where the user can create a new Forecasting Period
 * Table Row - Edit: Redirects for the [Forecasting Period Form page](https://github.com/maple-dev-team/docs/wiki/Forecasting-Period-Form-Page) sending the id of the Forecasting Period of the table row selected to be loaded.
 * Table Row - Delete: delete the Forecasting Period of the table row selected.
-  *  Deletion Rules: 
+  *  Rules: Show delete button if the Forecasting Period has no production plan created.
 
