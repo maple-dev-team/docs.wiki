@@ -40,6 +40,7 @@ Create or edit Forecast Period, and upload of sales data and stock count after t
       3. Columns names other than Sku must be Location names that exist on the system (columns represent the sales qty on the 
         location with the same name of the column name).
 
+
 #### Sales Section
 
 ##### Description
@@ -65,6 +66,8 @@ The table can be filtered by the following product fields:
 
 ##### Actions
 
+* **Export**: export all the table data according to the filters currently selected.
+
 #### Sales Summary Section
 
 ##### Description
@@ -73,12 +76,11 @@ This section displays a summary of the information saved from the file uploaded.
 
 ##### Table Columns
 
-* **Location**: full name of the product.
-* **# SKU**: 
-* **Total Qty**: 
+* **Location**: location name.*
+* **# SKU**: number of distinct skus uploaded for the location.*
+* **Total Qty**: sum of the sales qty of all the products for the location.*
 
-##### Actions
-
+*_Row with Location value "TOTAL" represents the sum of the values for all the locations on the table._
 
 
 ### Stock Tab
