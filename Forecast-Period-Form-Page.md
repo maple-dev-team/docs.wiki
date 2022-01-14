@@ -54,7 +54,7 @@ This section displays the information saved from the file uploaded.
 
 ##### Table Filters
 
-Table can be filtered by the following product fields:
+The table can be filtered by the following product fields:
 * SKU
 * Product Name
 * Brand
