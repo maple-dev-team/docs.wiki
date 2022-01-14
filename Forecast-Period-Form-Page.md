@@ -66,7 +66,7 @@ The table can be filtered by the following product fields:
 
 ##### Actions
 
-* **Export**: export all the table data according to the filters currently selected.
+* **Export**: export the table data (all pages) filtered by the filters currently selected.
 
 #### Sales Summary Section
 
