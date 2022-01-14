@@ -33,14 +33,13 @@ Create or edit Forecast Period, and upload of sales data and stock count after t
 * **Download Template**: downloads a template spreadsheet with the columns that need to be present on the upload file. The columns are of the template file change according to the list of locations selected at the Template Locations field.
   *  _Rules_: Button active when at least one location is selected. 
 
-* **Upload file**: validates and saves the information present on the file selected.
-  *  _Rules_: 
-  *  _Upload Validation Rules_: row information will be saved if the following rules are fulfilled
+* **Upload file**: validates and saves the information present on the file selected. The information uploaded will overwrite the information previously uploaded for the same Forecast Period.
+  *  _Rules_: File must be a spreadsheet.
+  *  _Upload Validation Rules_: file row information will be saved if the following rules are fulfilled
       1. Row must have the Sku column filled.
       2. Row Sku must exist on the system.
       3. Columns names other than Sku must be Location names that exist on the system (columns represent the sales qty on the 
         location with the same name of the column name).
-
 
 #### Sales Section
 
