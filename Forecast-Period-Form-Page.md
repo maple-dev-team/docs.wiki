@@ -54,13 +54,17 @@ This section displays the information saved from the file uploaded.
 
 ##### Table Filters
 
-* **SKU**: filter data by the product sku.
-* **Product Name**: filter data by the product name.
-* **Brand**: filter data by the product brand.
-* **Flavor**: filter data by the product flavor.
-* **Variant**: filter data by the product variant.
-* **Size**: filter data by the product size.
-* **Strength**: filter data by the product strength.
+Table can be filtered by the following product fields:
+
+* **SKU**
+* **Product Name**
+* **Brand**
+* **Flavor**
+* **Variant**
+* **Size**
+* **Strength**
+
+##### Actions
 
 #### Sales Summary Section
 
@@ -70,7 +74,11 @@ This section displays a summary of the information saved from the file uploaded.
 
 ##### Table Columns
 
-##### Table Filters
+* **Location**: full name of the product.
+* **# SKU**: 
+* **Total Qty**: 
+
+##### Actions
 
 
 
