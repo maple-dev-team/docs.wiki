@@ -56,13 +56,13 @@ This section displays the information saved from the file uploaded.
 
 Table can be filtered by the following product fields:
 
-* **SKU**
-* **Product Name**
-* **Brand**
-* **Flavor**
-* **Variant**
-* **Size**
-* **Strength**
+* SKU
+* Product Name
+* Brand
+* Flavor
+* Variant
+* Size
+* Strength
 
 ##### Actions
 
