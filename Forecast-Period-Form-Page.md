@@ -44,13 +44,29 @@ Create or edit Forecast Period, and upload of sales data and stock count after t
 
 ##### Description
 
+This section displays the information saved from the file uploaded.
+
 ##### Table Columns
 
+* **Product**: full name of the product.
+* **Location Columns**: product sales qty on the location with the same name as the column.
+* **Total**: sum of the product sales qty of all locations. 
+
 ##### Table Filters
+
+* **SKU**: filter data by the product sku.
+* **Product Name**: filter data by the product name.
+* **Brand**: filter data by the product brand.
+* **Flavor**: filter data by the product flavor.
+* **Variant**: filter data by the product variant.
+* **Size**: filter data by the product size.
+* **Strength**: filter data by the product strength.
 
 #### Sales Summary Section
 
 ##### Description
+
+This section displays a summary of the information saved from the file uploaded.
 
 ##### Table Columns
 
