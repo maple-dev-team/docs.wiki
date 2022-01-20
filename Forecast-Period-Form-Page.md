@@ -89,7 +89,9 @@ This section displays a summary of the information saved from the file uploaded.
 #### Inputs
 
 * **Stock Count Date**: date of the Live Stock Count that will be uploaded.
-  *  _Rules_: field is only displayed after the First Stock Count is uploaded.
+  *  _Rules_: 
+      1. Field is only displayed after the First Stock Count is uploaded.
+      2. Date must be a date between the Start date and End date of the Forecast Period selected.
 * **Template Locations**: list of the locations that will be included on the downloaded Template file.
   *  _Rules_: Allow multiple locations to be selected.
 * **Stock Warning Qty**: 
@@ -101,17 +103,18 @@ This section displays a summary of the information saved from the file uploaded.
 
 * **Download Template**: downloads a template spreadsheet with the columns that need to be present on the upload file. The columns are of the template file change according to the list of locations selected at the Template Locations field.
   *  _Rules_: Button active when at least one location is selected. 
-* **Upload First Stock Count**: validates and saves the information present on the file selected. The information uploaded will overwrite the information previously uploaded for the same Forecast Period.
+* **Upload First Stock Count**: validates and saves the information present on the file selected as the First Stock Count. The information uploaded will overwrite the First Stock Count information previously uploaded for the same Forecast Period.
   *  _Rules_: File must be a spreadsheet.
   *  _Upload Validation Rules_: file row information will be saved if the following rules are fulfilled
       1. Row must have the Sku column filled.
       2. Row Sku must exist on the system.
       3. Columns names other than Sku must be Location names that exist on the system (columns represent the sales qty on the 
         location with the same name of the column name).
-* **Upload Live Stock Count**: validates and saves the information present on the file selected. The information uploaded will overwrite the information previously uploaded for the same Forecast Period.
+* **Upload Live Stock Count**: validates and saves the information present on the file selected with the Stock Count Date selected. The information uploaded will overwrite the information previously uploaded for the same Forecast Period with the same Stock Count Date as the date selected.
   *  _Rules_: 
       1. File must be a spreadsheet.
       2. Button is only displayed after the First Stock Count is uploaded.
+      3. Button active only after the Stock Count Date is selected.
   *  _Upload Validation Rules_: file row information will be saved if the following rules are fulfilled
       1. Row must have the Sku column filled.
       2. Row Sku must exist on the system.
@@ -128,8 +131,10 @@ This section displays the information saved from the file uploaded for the Stock
 ##### Table Columns
 
 * **Product**: full name of the product.
-* **Location Columns**: product stock qty on the location with the same name as the column.
-* **Total**: sum of the product stock qty of all locations. 
+* **Location Columns**: product stock qty on the location with the same name as the column.*
+* **Total**: sum of the product stock qty of all locations.*
+
+*Table cell backgroud color will change to yellow if the stock qty on the cell is less or equal to the Stock Warning Qty.
 
 ##### Table Filters
 
