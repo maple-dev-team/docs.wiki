@@ -21,6 +21,8 @@ Create or edit Forecast Period, and upload of sales data and stock count after t
 * **Start Forecast Plan**: Create a new Forecast Period with the information inputted.  
 * **Save**: Save the fields changes on the Forecast Period selected.
 
+***
+
 ### Sales Tab 
 
 #### Inputs
@@ -76,14 +78,88 @@ This section displays a summary of the information saved from the file uploaded.
 
 ##### Table Columns
 
-* **Location**: location name.*
-* **# SKU**: number of distinct skus uploaded for the location.*
-* **Total Qty**: sum of the sales qty of all the products for the location.*
+* **Location**: location name.
+* **# SKU**: number of distinct skus uploaded for the location.
+* **Total Qty**: sum of the sales qty of all the products for the location.
 
-*_Row with Location value "TOTAL" represents the sum of the values for all the locations on the table._
-
+***
 
 ### Stock Tab
+
+#### Inputs
+
+* **Stock Count Date**: date of the Live Stock Count that will be uploaded.
+  *  _Rules_: field is only displayed after the First Stock Count is uploaded.
+* **Template Locations**: list of the locations that will be included on the downloaded Template file.
+  *  _Rules_: Allow multiple locations to be selected.
+* **Stock Warning Qty**: 
+  *  _Rules_: 
+      1. must be greater than 0
+      2. precision up to 2 decimal places
+
+#### Actions
+
+* **Download Template**: downloads a template spreadsheet with the columns that need to be present on the upload file. The columns are of the template file change according to the list of locations selected at the Template Locations field.
+  *  _Rules_: Button active when at least one location is selected. 
+* **Upload First Stock Count**: validates and saves the information present on the file selected. The information uploaded will overwrite the information previously uploaded for the same Forecast Period.
+  *  _Rules_: File must be a spreadsheet.
+  *  _Upload Validation Rules_: file row information will be saved if the following rules are fulfilled
+      1. Row must have the Sku column filled.
+      2. Row Sku must exist on the system.
+      3. Columns names other than Sku must be Location names that exist on the system (columns represent the sales qty on the 
+        location with the same name of the column name).
+* **Upload Live Stock Count**: validates and saves the information present on the file selected. The information uploaded will overwrite the information previously uploaded for the same Forecast Period.
+  *  _Rules_: 
+      1. File must be a spreadsheet.
+      2. Button is only displayed after the First Stock Count is uploaded.
+  *  _Upload Validation Rules_: file row information will be saved if the following rules are fulfilled
+      1. Row must have the Sku column filled.
+      2. Row Sku must exist on the system.
+      3. Columns names other than Sku must be Location names that exist on the system (columns represent the sales qty on the 
+        location with the same name of the column name).
+
+
+#### Stock Section
+
+##### Description
+
+This section displays the information saved from the file uploaded for the Stock Count tab selected.
+
+##### Table Columns
+
+* **Product**: full name of the product.
+* **Location Columns**: product stock qty on the location with the same name as the column.
+* **Total**: sum of the product stock qty of all locations. 
+
+##### Table Filters
+
+The table can be filtered by the following fields:
+* SKU
+* Product Name
+* Brand
+* Flavor
+* Variant
+* Size
+* Strength
+* Only SKUs with Warning: when marked displays rows that has at least one location with stock qty less or equal to the Stock Warning Qty.
+
+##### Actions
+
+* **Export**: export the table data (all pages) filtered by the filters currently selected.
+
+#### Stock Summary Section
+
+##### Description
+
+This section displays a summary of the information saved from the file uploaded for the Stock Count tab selected.
+
+##### Table Columns
+
+* **Location**: location name.*
+* **# SKU**: number of distinct skus uploaded for the location.
+* **# SKU with 0 Stock**: number of distinct skus uploaded for the location with stock qty 0.
+* **# SKU with Stock Warning**: number of distinct skus uploaded for the location with stock qty less or equal to the Stock Warning Qty.
+* **Total Qty**: sum of the stock qty of all the products for the location.
 
 
 ### [Flow](https://github.com/maple-dev-team/docs/blob/main/files/Forecast-Period-Form-Process.png?raw=true)
