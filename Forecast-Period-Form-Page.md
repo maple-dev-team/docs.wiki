@@ -166,6 +166,7 @@ This section displays a summary of the information saved from the file uploaded 
 * **# SKU with Stock Warning**: number of distinct skus uploaded for the location with stock qty less or equal to the Stock Warning Qty.
 * **Total Qty**: sum of the stock qty of all the products for the location.
 
+***
 
 ### [Flow](https://github.com/maple-dev-team/docs/blob/main/files/Forecast-Period-Form-Process.png?raw=true)
 ![Forecast Period Form Process](https://github.com/maple-dev-team/docs/blob/3b8c45bec920b5191a70493b15d1aeadf51c196e/files/Forecast-Period-Form-Process.png)
