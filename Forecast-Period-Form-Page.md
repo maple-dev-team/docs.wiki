@@ -160,7 +160,7 @@ This section displays a summary of the information saved from the file uploaded 
 
 ##### Table Columns
 
-* **Location**: location name.*
+* **Location**: location name.
 * **# SKU**: number of distinct skus uploaded for the location.
 * **# SKU with 0 Stock**: number of distinct skus uploaded for the location with stock qty 0.
 * **# SKU with Stock Warning**: number of distinct skus uploaded for the location with stock qty less or equal to the Stock Warning Qty.
