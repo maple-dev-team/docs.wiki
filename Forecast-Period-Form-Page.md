@@ -96,9 +96,9 @@ This section displays a summary of the information saved from the file uploaded.
   *  _Rules_: Allow multiple locations to be selected.
 * **Stock Warning Qty**: 
   *  _Rules_: 
-      1. must be greater than 0
-      2. precision up to 2 decimal places
-      3. value saved automatically when changed
+      1. Must be greater than 0
+      2. Precision up to 2 decimal places
+      3. Value saved automatically when changed
 
 #### Actions
 
