@@ -98,6 +98,7 @@ This section displays a summary of the information saved from the file uploaded.
   *  _Rules_: 
       1. must be greater than 0
       2. precision up to 2 decimal places
+      3. value saved automatically when changed
 
 #### Actions
 
