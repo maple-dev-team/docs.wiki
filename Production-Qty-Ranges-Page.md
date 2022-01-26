@@ -1,6 +1,6 @@
 ### Objective
 
-Display list of Forecast Periods.
+Display list of Production Qty Ranges, which is used on the forecast production plan to get the production batch size of each item according to the product bottle size and the average sales qty.
 
 ### Overview
 
