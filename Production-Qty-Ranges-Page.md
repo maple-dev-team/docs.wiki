@@ -1,6 +1,6 @@
 ### Objective
 
-Display list of Production Qty Ranges, which is used on the forecast production plan to get the production batch size of each item according to the product bottle size and the average sales qty.
+Display list of Production Qty Ranges, which is used on the forecast production plan to get the production batch size for each item according to the product bottle size and the average sales qty.
 
 ### Overview
 
