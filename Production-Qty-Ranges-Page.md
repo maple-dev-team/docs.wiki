@@ -6,7 +6,7 @@ Display list of Production Qty Ranges, which is used on the forecast production 
 
 #### Table Columns
 
-* **Bottle Size**: Product bottle size.
+* **Bottle Size**: Product size.
 * **Batch Size**: Batch size name.
 * **Batch Size Volume**: Batch size volume in ml.
 * **Bottles Qty**: Quantity of bottles with the row bottle size that can be produced with the row batch size volume.
@@ -21,10 +21,18 @@ The data can be filtered by the fields:
 * Bottle Size
 * Batch Size
 
+#### Inputs
+
+* **Template Bottle Sizes**: list of the product sizes that will be included on the downloaded Template file.
+  *  _Rules_: Allow multiple product sizes to be selected.
 
 #### Page Actions
 
-* **Create**: Redirects to the [Forecast Period Form page](https://github.com/maple-dev-team/docs/wiki/Forecast-Period-Form-Page) where the user can create a new Forecasting Period.
-* **Table Row - Edit**: Redirects to the [Forecast Period Form page](https://github.com/maple-dev-team/docs/wiki/Forecast-Period-Form-Page) sending the id of the Forecasting Period of the table row selected to be loaded.
-* **Table Row - Delete**: delete the Forecasting Period of the table row selected.
-  *  _Rules_: Show delete button if the Forecasting Period has no production plan created.
+* **Download Template**: downloads a template spreadsheet with the columns that need to be present on the upload file. The rows of the template are automatically filled with a combination of the product sizes selected and the list of Batch Sizes available on the system.
+  *  _Rules_: Button active when at least one product size is selected. 
+* **Upload file**: validates and saves the information present on the file selected. The information uploaded will overwrite the information previously uploaded.
+  *  _Rules_: File must be a spreadsheet.
+  *  _Upload Validation Rules_: file row information will be saved if the following rules are fulfilled
+      1. Bottle Size, Batch Size, Batch Size Qty, Avg Sales Lower Range and Avg Sales Upper Range must be filled.
+      2. Bottle Size, Batch Size Qty, Avg Sales Lower Range and Avg Sales Upper must exist on the system.
+      3. Batch Size must exist on the system.
