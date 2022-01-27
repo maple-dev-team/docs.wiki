@@ -6,16 +6,21 @@ Display list of Production Qty Ranges, which is used on the forecast production 
 
 #### Table Columns
 
-* **Bottle Size**: 
-* **Batch Size**: 
-
+* **Bottle Size**: Product bottle size.
+* **Batch Size**: Batch size name.
+* **Batch Size Volume**: Batch size volume in ml.
+* **Bottles Qty**: Quantity of bottles with the row bottle size that can be produced with the row batch size volume.
+  *  _Rules_: Formula = Batch Size Volume / Bottle Size.
+* **Avg Sales Lower Range**: Lower value of the Average Sales Range, for which the row batch size is selected to be produced.
+* **Avg Sales Upper Range**: Upper value of the Average Sales Range, for which the row batch size is selected to be produced.
 
 #### Table Filters
 
-* **Period Type**: Select if you will filter the table by Start Date or End Date of the Forecasting Period.*
-* **Date Range** (Start Date - End Date): Date range in which search the Period Type selected.*
+The data can be filtered by the fields:
 
-*_Both filters need to be filled to filter the table data by date. If one these two filters is empty, the data will not be filtered._
+* Bottle Size
+* Batch Size
+
 
 #### Page Actions
 
