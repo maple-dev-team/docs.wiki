@@ -93,3 +93,7 @@ This section of the page is only displayed after the Forecast Production Plan is
 * **Total**: this column values are calculated considering both the Production Plan items that have Plan Type (Prio List, Confirmed Production, Delayed Plan) selected, and the Production Orders already on production.
 * **Total Production Capacity**: For this column, the "Planned Qty" row represents the total production capacity for the period, calculated with the values inputted on the Number of Shifts and Performance fields.
 
+***
+
+### [Flow]()
+![]()
