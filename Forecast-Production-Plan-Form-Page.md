@@ -95,5 +95,4 @@ This section of the page is only displayed after the Forecast Production Plan is
 
 ***
 
-### [Flow]()
-![]()
+### Flow
