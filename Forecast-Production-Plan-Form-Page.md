@@ -53,20 +53,43 @@ Create or edit Forecast Production Plan.
 
 ***
 
-### Production Plan Summary 
-
-#### Production Capacity Inputs
-
-#### Table Rows
-
-#### Table Columns
-
-***
-
 #### Production Plan Items
+
+This section of the page is only displayed after the Forecast Production Plan is created.
 
 #### Table Columns
 
 #### Table Inputs
 
+***
+
+### Production Plan Summary 
+
+This section of the page is only displayed after the Forecast Production Plan is created.
+
+#### Production Capacity Inputs
+
+* **Number of Shifts**: number of machine shifts during the period.
+  *  _Rules_:
+      1. Automatically filled with the default number of shifts (if exists) for new Production Plans. Filled with saved value for 
+         edit existing Production Plan.
+      2. Field is disabled for edition after the Forecast Production Plan is submitted.
+  *  _Actions_: Changes on the value will trigger a recalculation of the Total Production Capacity column of the Summary.
+* **Performance (%)**: average percentage of the available total capacity that is used for production.
+  *  _Rules_:
+      1. Automatically filled with value calculated based on historical production data of the last 6 weeks for new Production Plans. Filled 
+         with saved value for edit existing Production Plan.
+      2. Field is disabled for edition after the Forecast Production Plan is submitted.
+  *  _Actions_: Changes on the value will trigger a recalculation of the Total Production Capacity column of the Summary.
+
+#### Table Rows
+
+* **Planned # SKUs**: number of distinct SKUs.
+* **Planned Qty**: total quantity of bottles.
+
+#### Table Columns
+
+* **Dates Columns**: One column is created for each day of the Forecast Period. For these columns the values are calculated based on the Production Plan items that have Plan Type (Prio List, Confirmed Production, Delayed Plan) selected and the same Production Planned Date as the column.
+* **Total**: this column values are calculated considering both the Production Plan items that have Plan Type (Prio List, Confirmed Production, Delayed Plan) selected, and the Production Orders already on production.
+* **Total Production Capacity**: For this column, the "Planned Qty" row represents the total production capacity for the period, calculated with the values inputted on the Number of Shifts and Performance fields.
 
