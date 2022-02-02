@@ -51,6 +51,8 @@ Create or edit Forecast Production Plan.
 * **Submit**: Freeze values of the Production Plan items with values on the time of the submission, creates production orders for the items that have Plan Type (Prio List, Confirmed Production, Delayed Plan) selected, and changes Production Plan status to "Submitted".
   *  _Rules_: Button is displayed only after the Forecast Production Plan is generated.
 
+***
+
 ### Production Plan Summary 
 
 #### Production Capacity Inputs
@@ -58,6 +60,8 @@ Create or edit Forecast Production Plan.
 #### Table Rows
 
 #### Table Columns
+
+***
 
 #### Production Plan Items
 
