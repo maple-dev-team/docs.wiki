@@ -17,6 +17,7 @@ Create or edit Forecast Production Plan.
   *  _Rules_:
       1. Display only Forecast Stock Counts uploaded for the Forecast Period selected.
       2. Field is disabled for edition after the Production Plan is submitted.
+      3. Field is disabled for edition after the Forecast Period ends.
   *  _Actions_: When value changes, checks if there is any Forecast Production Plan in progress for the Forecast Stock Count selected. If 
       there is, it brings the existing Forecast Production Plan to be edited.
 * **Calculation Weeks**: number of weeks used to calculate the sales average on the Forecast Production Plan generation.*
@@ -25,6 +26,8 @@ Create or edit Forecast Production Plan.
          edit existing Production Plan.
       2. Field is disabled for edition before the Forecast Stock Count is selected.
       3. Field is disabled for edition after the Forecast Production Plan is submitted.
+      4. Field is disabled for edition after the Forecast Period ends.
+
 
 #### Actions
 
@@ -70,10 +73,26 @@ This section of the page is only displayed after the Forecast Production Plan is
 
 #### Table Inputs
 
-* **Planned Qty**: .
-* **Plan Type Columns (Prio List, Confirmed Production, Delayed Plan)**: .
-* **Production Planned Date**: .
-* **Notes**: .
+* **Planned Qty**: planned quantity to be produced*.
+  *  _Rules_:
+      1. Field is disabled for edition after the Production Plan is submitted.
+      2. Field is disabled for edition after the Forecast Period ends.
+* **Plan Type Columns (Prio List, Confirmed Production, Delayed Plan)**: plan type for production*.
+  *  _Rules_:
+      1. Can't be selected unless the Planned Qty is greater than 0.
+      2. Field is disabled for edition after the Production Plan is submitted.
+      3. Field is disabled for edition after the Forecast Period ends.
+* **Production Planned Date**: date planned for the product to be produced*.
+  *  _Rules_:
+      1. Date must be a date between the start or current date (which is greater) and end of the Forecast Period selected.
+      2. Field is disabled for edition after the Production Plan is submitted.
+      3. Field is disabled for edition after the Forecast Period ends.
+* **Notes**: notes/comments field*.
+  *  _Rules_: 
+      1. Field is disabled for edition after the Production Plan is submitted.
+      2. Field is disabled for edition after the Forecast Period ends.
+
+*_Any change on the values of the inputs will automatically save the row_
 
 #### Table Columns
 
@@ -118,12 +137,14 @@ This section of the page is only displayed after the Forecast Production Plan is
       1. Automatically filled with the default number of shifts (if exists) for new Production Plans. Filled with saved value for 
          edit existing Production Plan.
       2. Field is disabled for edition after the Forecast Production Plan is submitted.
+      3. Field is disabled for edition after the Forecast Period ends.
   *  _Actions_: Changes on the value will trigger a recalculation of the Total Production Capacity column of the Summary.
 * **Performance (%)**: average percentage of the available total capacity that is used for production.
   *  _Rules_:
       1. Automatically filled with value calculated based on historical production data of the last 6 weeks for new Production Plans. Filled 
          with saved value for edit existing Production Plan.
       2. Field is disabled for edition after the Forecast Production Plan is submitted.
+      3. Field is disabled for edition after the Forecast Period ends.
   *  _Actions_: Changes on the value will trigger a recalculation of the Total Production Capacity column of the Summary.
 
 #### Table Rows
