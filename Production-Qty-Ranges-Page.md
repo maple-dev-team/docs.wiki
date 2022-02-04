@@ -36,3 +36,8 @@ The data can be filtered by the fields:
       1. Bottle Size, Batch Size, Batch Size Qty, Avg Sales Lower Range and Avg Sales Upper Range must be filled.
       2. Bottle Size, Batch Size Qty, Avg Sales Lower Range and Avg Sales Upper must exist on the system.
       3. Batch Size must exist on the system.
+
+***
+
+### [Flow](https://github.com/maple-dev-team/docs/blob/main/files/Forecast-Period-Form-Process.png?raw=true)
+![Forecast Period Form Process](https://github.com/maple-dev-team/docs/blob/3b8c45bec920b5191a70493b15d1aeadf51c196e/files/Forecast-Period-Form-Process.png)
