@@ -1,6 +1,6 @@
 ### Objective
 
-This is an overview of all the Forecasting Process.
+This is an overview of all the Forecast Process.
 
 For more details of each page process and information access the pages wiki:
 
