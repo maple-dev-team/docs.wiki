@@ -9,7 +9,7 @@ Create or edit Forecast Period, and upload of sales data and stock count after t
 * **Start Date**: date when the Forecast Period starts.*
   *  _Rules_: 
       1. Start Date must be a Monday.
-      2. Start can't coincide with the date ranges (start date to end date) of Forecast Periods previously created.  
+      2. Start can't coincide with the date ranges of Forecast Periods previously created.  
       3. Field is disabled for edition after the Forecast Period is created.
 
 *_Required field_
