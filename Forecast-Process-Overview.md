@@ -13,5 +13,5 @@ For more details of each page process and information access the pages wiki:
 ***
 
 ### [Flow](https://github.com/maple-dev-team/docs/blob/main/files/Forecasting%20Process.png?raw=true)
-![Forecast Process](https://github.com/maple-dev-team/docs/blob/84ae9518fc2704c7abdf78ba057cde5b2f6dfb58/files/Forecasting%20Process.png)
+![Forecast Process](https://github.com/maple-dev-team/docs/blob/ccbe925ff369aa0689230f97c884fbb044f1623b/files/Forecasting%20Process.png)
 
