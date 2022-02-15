@@ -6,20 +6,23 @@ Create or edit Forecast Period, and upload of sales data and stock count after t
 
 #### Inputs
 
-* **Name**: Name used to identify the Forecast Period.*
-  *  _Rules_: Name must be unique.
-* **Forecast Period (Start Date and End Date)**: dates when the Forecast Period starts and ends.*
+* **Start Date**: date when the Forecast Period starts.*
   *  _Rules_: 
-      1. Start and End Dates can't coincide with the date ranges (start date to end date) of Forecast Periods previously created.  
-      2. Field is disabled for edition after the Forecast Period is created.
+      1. Start Date must be a Monday.
+      2. Start can't coincide with the date ranges (start date to end date) of Forecast Periods previously created.  
+      3. Field is disabled for edition after the Forecast Period is created.
 
 *_Required field_
+
+#### Fields
+
+* **End Date**: date when the Forecast Period ends.
+  *  _Rules_: Field automatically calculated by adding 6 days to the Start Date selected.
 
 #### Actions
 
 * **Back to List**: returns to [Forecast Periods page](https://github.com/maple-dev-team/docs/wiki/Forecast-Periods-Page).
-* **Start Forecast Plan**: Create a new Forecast Period with the information inputted.  
-* **Save**: Save the fields changes on the Forecast Period selected.
+* **Start Forecast Plan**: Create a new Forecast Period with the information inputted.
 
 ***
 
