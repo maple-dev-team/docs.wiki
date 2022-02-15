@@ -1,6 +1,6 @@
 ### Objective
 
-Display list of Forecast Production Plans.
+Display list of Forecast Production Plans with the Forecast Period selected.
 
 ### Overview
 
