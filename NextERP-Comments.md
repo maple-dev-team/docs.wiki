@@ -2,7 +2,7 @@
 
 ### 1.
 
-     through the comment feed component in vue, this method requires some lines of code in the target's resource file such as these:
+through the comment feed component in vue, this method requires some lines of code in the target's resource file such as these:
 
 ![image](https://user-images.githubusercontent.com/85237231/157123861-2ff07e90-c190-4715-99c6-b86fda489b03.png)
 
