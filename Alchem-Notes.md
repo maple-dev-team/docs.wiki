@@ -21,10 +21,7 @@ A good inspiration site to look at for many of the points mentioned above would 
   
 **SALES**
 
-Alchem sales would mostly go like this:
-Client wants new flavors developed, or flavors cloned, sales person creates a project in alchem ERP system, adds an entry for each sample, adds notes about client's needs. R&D Manager looks at the sales project, optionally adds new entries (lets say, the customer wants a strawberry flavor, and the company has 6 strawberry flavors with different profiles, to have a better idea of the customer's needs, they'd have some of those 6 made as samples, and sent to the customer)
-
-Sales person is in charge of communication with the customer, knowing whether a product is approved, rejected, or needs some final touches, etc.
+This portion is somewhat done on nextERP, but it's better to go in depth with Roberto about
 
 **CUSTOMER SERVICES**
 
