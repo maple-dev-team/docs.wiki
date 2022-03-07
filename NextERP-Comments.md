@@ -4,7 +4,7 @@
 
      through the comment feed component in vue, this method requires some lines of code in the target's resource file such as these:
 
-     ![image](https://user-images.githubusercontent.com/85237231/157123861-2ff07e90-c190-4715-99c6-b86fda489b03.png)
+![image](https://user-images.githubusercontent.com/85237231/157123861-2ff07e90-c190-4715-99c6-b86fda489b03.png)
 
 This image shows the code behind an "Info Card" which can be customized to carry the information and show it as needed for the page.
 The info card is completely optional and if not sent along within the resource, it will not be drawn in the comment component
