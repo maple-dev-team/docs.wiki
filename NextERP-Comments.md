@@ -9,11 +9,11 @@
 This image shows the code behind an "Info Card" which can be customized to carry the information and show it as needed for the page.
 The info card is completely optional and if not sent along within the resource, it will not be drawn in the comment component
 
-     ![image](https://user-images.githubusercontent.com/85237231/157124013-7bd6cb36-1a5b-4d3b-9890-db02ff887051.png)
+![image](https://user-images.githubusercontent.com/85237231/157124013-7bd6cb36-1a5b-4d3b-9890-db02ff887051.png)
 
 This image shows the more important info to make sure the comment component works, this is how it would look in the front end:
 
-     ![image](https://user-images.githubusercontent.com/85237231/157124948-d2ad725f-2ca0-4b1e-88b7-63e6e57d7705.png)
+![image](https://user-images.githubusercontent.com/85237231/157124948-d2ad725f-2ca0-4b1e-88b7-63e6e57d7705.png)
 
 Commentable_type is to separate comments between different pages and modules (if a production order has the same ID as a hplc request, thanks to commentable_type they will be differenciable)
 
