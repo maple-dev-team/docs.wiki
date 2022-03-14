@@ -24,3 +24,10 @@ To install the EC2 Instance Connect CLI package
 ```sh
 pip install ec2instanceconnectcli
 ```
+
+Step 1:
+```sh
+mssh ubuntu@i-0899dbbe2b167d55e
+```
+
+
