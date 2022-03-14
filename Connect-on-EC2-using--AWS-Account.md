@@ -1,3 +1,5 @@
+### Requirements
+aws cli
 
 ### Through your bash console
 Step 1:
