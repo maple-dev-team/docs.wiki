@@ -16,3 +16,11 @@ ssh -i your_key.pub ubuntu@ec2-15-222-109-19.ca-central-1.compute.amazonaws.com
 
 See more: 
 [Connect using EC2 Instance Connect](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-instance-connect-methods.html)
+
+
+### Through your mssh
+
+To install the EC2 Instance Connect CLI package
+```sh
+pip install ec2instanceconnectcli
+```
